@@ -1,8 +1,15 @@
-"""Mom Just Learned to Text: The One-Liner (v1 draft)."""
+"""Mom Just Learned to Text: The One-Liner.
+
+Final (v2): replaced the TV draft with a group-chat mishap in mom's
+own caps voice; the soup question lands last. 89 of 120 characters.
+"""
 
 import os
 
-TEXT = "WHO IS THE MAN IN THE TV AND WHY IS HIS TIE SO CROOKED LOL"
+TEXT = (
+    "HI HONEY THIS IS MOM. WHY IS EVERYONE IN THIS PHONE. "
+    "ALSO I MADE SOUP. HOW DO I SEND SOUP"
+)
 
 LIMIT = 120
 
